@@ -1,0 +1,250 @@
+{
+  "algorithm": "swing_momentum",
+  "version": "0.1.0",
+  "symbol": "HCLTECH",
+  "window": {
+    "start_date": "09-11-2026",
+    "end_date": "09-12-2026",
+    "calendar_days": 30,
+    "trading_rows": 19
+  },
+  "trend": {
+    "direction": "DownTrend",
+    "reason": "monthly_high_is_closer_to_current_day",
+    "monthly_high": {
+      "date": "09-12-2026",
+      "price": 1604.8,
+      "distance_to_current_trading_rows": 0
+    },
+    "monthly_low": {
+      "date": "19-11-2026",
+      "price": 1309.4,
+      "distance_to_current_trading_rows": 11
+    },
+    "current": {
+      "date": "09-12-2026",
+      "open": 1550.0,
+      "high": 1604.8,
+      "low": 1540.2,
+      "close": 1604.6
+    }
+  },
+  "signals": {
+    "active_signal": "bearish_momentum",
+    "strength": "weak",
+    "events": [
+      {
+        "date": "09-11-2026",
+        "type": "bearish_momentum",
+        "rule": "open_equals_high",
+        "open": 1432.0,
+        "high": 1432.0,
+        "low": 1394.1,
+        "close": 1407.0
+      },
+      {
+        "date": "11-11-2026",
+        "type": "bearish_momentum",
+        "rule": "open_equals_high",
+        "open": 1431.2,
+        "high": 1431.2,
+        "low": 1389.2,
+        "close": 1395.0
+      },
+      {
+        "date": "26-11-2026",
+        "type": "bullish_momentum",
+        "rule": "open_equals_low",
+        "open": 1386.0,
+        "high": 1468.6,
+        "low": 1386.0,
+        "close": 1468.6
+      },
+      {
+        "date": "27-11-2026",
+        "type": "bearish_momentum",
+        "rule": "open_equals_high",
+        "open": 1464.8,
+        "high": 1464.8,
+        "low": 1420.0,
+        "close": 1424.1
+      },
+      {
+        "date": "04-12-2026",
+        "type": "bullish_momentum",
+        "rule": "open_equals_low",
+        "open": 1392.3,
+        "high": 1441.0,
+        "low": 1392.3,
+        "close": 1438.8
+      },
+      {
+        "date": "07-12-2026",
+        "type": "bullish_momentum",
+        "rule": "open_equals_low",
+        "open": 1448.0,
+        "high": 1516.4,
+        "low": 1448.0,
+        "close": 1512.0
+      }
+    ]
+  },
+  "levels": {
+    "expected_next_zone": "monthly_low",
+    "target_reference": {
+      "label": "monthly_low",
+      "price": 1309.4
+    },
+    "opposite_extreme": {
+      "label": "monthly_high",
+      "price": 1604.8
+    },
+    "risk_reference": {
+      "label": "monthly_high",
+      "price": 1604.8
+    }
+  },
+  "verdict": {
+    "state": "weakly_confirmed_downtrend",
+    "confidence": "low",
+    "notes": [
+      "Trend is DownTrend because monthly_high_is_closer_to_current_day.",
+      "Active signal is bearish_momentum with weak strength."
+    ]
+  },
+  "source_rows": [
+    {
+      "date": "09-11-2026",
+      "open": 1432.0,
+      "high": 1432.0,
+      "low": 1394.1,
+      "close": 1407.0
+    },
+    {
+      "date": "11-11-2026",
+      "open": 1431.2,
+      "high": 1431.2,
+      "low": 1389.2,
+      "close": 1395.0
+    },
+    {
+      "date": "12-11-2026",
+      "open": 1388.0,
+      "high": 1399.0,
+      "low": 1372.4,
+      "close": 1380.8
+    },
+    {
+      "date": "13-11-2026",
+      "open": 1380.7,
+      "high": 1396.7,
+      "low": 1368.5,
+      "close": 1378.0
+    },
+    {
+      "date": "16-11-2026",
+      "open": 1390.9,
+      "high": 1398.6,
+      "low": 1371.1,
+      "close": 1384.6
+    },
+    {
+      "date": "17-11-2026",
+      "open": 1375.0,
+      "high": 1381.3,
+      "low": 1350.6,
+      "close": 1355.7
+    },
+    {
+      "date": "18-11-2026",
+      "open": 1349.0,
+      "high": 1362.0,
+      "low": 1333.4,
+      "close": 1344.7
+    },
+    {
+      "date": "19-11-2026",
+      "open": 1340.1,
+      "high": 1342.4,
+      "low": 1309.4,
+      "close": 1332.9
+    },
+    {
+      "date": "20-11-2026",
+      "open": 1326.0,
+      "high": 1363.0,
+      "low": 1317.5,
+      "close": 1344.4
+    },
+    {
+      "date": "23-11-2026",
+      "open": 1361.0,
+      "high": 1377.9,
+      "low": 1348.0,
+      "close": 1364.3
+    },
+    {
+      "date": "25-11-2026",
+      "open": 1390.0,
+      "high": 1396.0,
+      "low": 1363.6,
+      "close": 1380.0
+    },
+    {
+      "date": "26-11-2026",
+      "open": 1386.0,
+      "high": 1468.6,
+      "low": 1386.0,
+      "close": 1468.6
+    },
+    {
+      "date": "27-11-2026",
+      "open": 1464.8,
+      "high": 1464.8,
+      "low": 1420.0,
+      "close": 1424.1
+    },
+    {
+      "date": "30-11-2026",
+      "open": 1429.0,
+      "high": 1450.7,
+      "low": 1408.1,
+      "close": 1434.8
+    },
+    {
+      "date": "01-12-2026",
+      "open": 1434.6,
+      "high": 1445.5,
+      "low": 1410.2,
+      "close": 1433.6
+    },
+    {
+      "date": "04-12-2026",
+      "open": 1392.3,
+      "high": 1441.0,
+      "low": 1392.3,
+      "close": 1438.8
+    },
+    {
+      "date": "07-12-2026",
+      "open": 1448.0,
+      "high": 1516.4,
+      "low": 1448.0,
+      "close": 1512.0
+    },
+    {
+      "date": "08-12-2026",
+      "open": 1516.0,
+      "high": 1558.8,
+      "low": 1485.2,
+      "close": 1555.0
+    },
+    {
+      "date": "09-12-2026",
+      "open": 1550.0,
+      "high": 1604.8,
+      "low": 1540.2,
+      "close": 1604.6
+    }
+  ]
+}
