@@ -1,0 +1,214 @@
+{
+  "algorithm": "swing_momentum",
+  "version": "0.1.0",
+  "symbol": "NTPC",
+  "window": {
+    "start_date": "10-11-2026",
+    "end_date": "10-12-2026",
+    "calendar_days": 30,
+    "trading_rows": 19
+  },
+  "trend": {
+    "direction": "DownTrend",
+    "reason": "monthly_high_is_closer_to_current_day",
+    "monthly_high": {
+      "date": "30-11-2026",
+      "price": 335.35,
+      "distance_to_current_trading_rows": 6
+    },
+    "monthly_low": {
+      "date": "25-11-2026",
+      "price": 313.5,
+      "distance_to_current_trading_rows": 9
+    },
+    "current": {
+      "date": "10-12-2026",
+      "open": 317.8,
+      "high": 320.0,
+      "low": 313.55,
+      "close": 313.55
+    }
+  },
+  "signals": {
+    "active_signal": "bearish_momentum",
+    "strength": "recent",
+    "events": [
+      {
+        "date": "01-12-2026",
+        "type": "bearish_momentum",
+        "rule": "open_equals_high",
+        "open": 333.4,
+        "high": 333.4,
+        "low": 324.7,
+        "close": 327.35
+      },
+      {
+        "date": "08-12-2026",
+        "type": "bearish_momentum",
+        "rule": "open_equals_high",
+        "open": 327.75,
+        "high": 327.75,
+        "low": 321.45,
+        "close": 322.5
+      }
+    ]
+  },
+  "levels": {
+    "expected_next_zone": "monthly_low",
+    "target_reference": {
+      "label": "monthly_low",
+      "price": 313.5
+    },
+    "opposite_extreme": {
+      "label": "monthly_high",
+      "price": 335.35
+    },
+    "risk_reference": {
+      "label": "monthly_high",
+      "price": 335.35
+    }
+  },
+  "verdict": {
+    "state": "confirmed_downtrend",
+    "confidence": "medium",
+    "notes": [
+      "Trend is DownTrend because monthly_high_is_closer_to_current_day.",
+      "Active signal is bearish_momentum with recent strength."
+    ]
+  },
+  "source_rows": [
+    {
+      "date": "11-11-2026",
+      "open": 328.5,
+      "high": 333.85,
+      "low": 325.75,
+      "close": 327.0
+    },
+    {
+      "date": "12-11-2026",
+      "open": 327.05,
+      "high": 327.45,
+      "low": 321.85,
+      "close": 323.0
+    },
+    {
+      "date": "13-11-2026",
+      "open": 321.0,
+      "high": 322.95,
+      "low": 317.05,
+      "close": 319.1
+    },
+    {
+      "date": "16-11-2026",
+      "open": 319.35,
+      "high": 321.3,
+      "low": 316.85,
+      "close": 321.25
+    },
+    {
+      "date": "17-11-2026",
+      "open": 320.0,
+      "high": 322.1,
+      "low": 318.8,
+      "close": 321.8
+    },
+    {
+      "date": "18-11-2026",
+      "open": 319.0,
+      "high": 320.75,
+      "low": 317.1,
+      "close": 320.4
+    },
+    {
+      "date": "19-11-2026",
+      "open": 318.35,
+      "high": 325.45,
+      "low": 317.8,
+      "close": 325.0
+    },
+    {
+      "date": "20-11-2026",
+      "open": 321.5,
+      "high": 324.0,
+      "low": 318.8,
+      "close": 321.5
+    },
+    {
+      "date": "23-11-2026",
+      "open": 322.9,
+      "high": 323.7,
+      "low": 314.85,
+      "close": 315.45
+    },
+    {
+      "date": "25-11-2026",
+      "open": 315.0,
+      "high": 321.5,
+      "low": 313.5,
+      "close": 318.0
+    },
+    {
+      "date": "26-11-2026",
+      "open": 318.4,
+      "high": 322.5,
+      "low": 316.95,
+      "close": 320.25
+    },
+    {
+      "date": "27-11-2026",
+      "open": 321.0,
+      "high": 324.9,
+      "low": 317.35,
+      "close": 319.75
+    },
+    {
+      "date": "30-11-2026",
+      "open": 319.75,
+      "high": 335.35,
+      "low": 317.7,
+      "close": 335.35
+    },
+    {
+      "date": "01-12-2026",
+      "open": 333.4,
+      "high": 333.4,
+      "low": 324.7,
+      "close": 327.35
+    },
+    {
+      "date": "04-12-2026",
+      "open": 326.3,
+      "high": 326.35,
+      "low": 321.4,
+      "close": 322.0
+    },
+    {
+      "date": "07-12-2026",
+      "open": 322.0,
+      "high": 328.75,
+      "low": 319.95,
+      "close": 328.75
+    },
+    {
+      "date": "08-12-2026",
+      "open": 327.75,
+      "high": 327.75,
+      "low": 321.45,
+      "close": 322.5
+    },
+    {
+      "date": "09-12-2026",
+      "open": 322.5,
+      "high": 325.15,
+      "low": 317.8,
+      "close": 317.8
+    },
+    {
+      "date": "10-12-2026",
+      "open": 317.8,
+      "high": 320.0,
+      "low": 313.55,
+      "close": 313.55
+    }
+  ]
+}
